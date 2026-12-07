@@ -1,0 +1,13 @@
+{
+  "name": "MathLink",
+  "version": "2.5",
+  "bundle": "Math Link.app",
+  "executable": "MathLink",
+  "bundle_id": "local.mathlink.app",
+  "swift": [
+    "MathLink.swift",
+    "Voice.swift"
+  ],
+  "g3a": "MATHLINK.g3a",
+  "support": "MathLink"
+}

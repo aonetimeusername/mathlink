@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Math Link</string>
+	<key>CFBundleExecutable</key>
+	<string>MathLink</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.mathlink.app</string>
+	<key>CFBundleName</key>
+	<string>Math Link</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.5</string>
+	<key>CFBundleVersion</key>
+	<string>25</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>По кнопке F6 на калькуляторе MathLink записывает вашу речь микрофоном Mac для ввода условия задачи. Запись можно остановить повторным нажатием F6.</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>MathLink распознаёт продиктованное условие и возвращает текст на калькулятор для проверки. Аудио может обрабатываться серверами Apple. Задача отправляется модели только после вашего подтверждения на калькуляторе.</string>
+</dict>
+</plist>

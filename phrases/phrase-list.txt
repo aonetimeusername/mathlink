@@ -1,0 +1,332 @@
+MathLink 2.5 — 330 готовых формулировок
+
+1. Find the equation of the straight line through
+2. Find the gradient of the line through
+3. Find the distance between
+4. Find the midpoint of
+5. Find the equation of a line parallel to
+6. Find the equation of a line perpendicular to
+7. passing through the point
+8. Find the point of intersection of
+9. and
+10. Write in the form y=mx+c
+11. Find the x- and y-intercepts of
+12. Given f(x)=
+13. Given g(x)=
+14. Calculate the value of f(...)
+15. Calculate the value of g(...)
+16. Find f(g(x)) in its simplest form
+17. Find g(f(x)) in its simplest form
+18. Find f(f(x)) in its simplest form
+19. Find g(g(x)) in its simplest form
+20. Calculate the value of f(g(...))
+21. Calculate the value of g(f(...))
+22. Find the inverse function f^-1(x)
+23. Find the inverse function g^-1(x)
+24. State the domain and range
+25. State the domain
+26. State the range
+27. where x >= ...
+28. where x <= ...
+29. Find x when f(x)=...
+30. Solve the equation
+31. Factorise
+32. Expand the brackets
+33. Simplify
+34. Complete the square
+35. Find the roots and turning points of
+36. Which of these relations are functions?
+37. Show your working
+38. Use the quadratic formula to solve
+39. Use your GDC
+40. Give your answers correct to 2 decimal places
+41. Give your answer to 3 significant figures
+42. Give your answer in exact form
+43. Explain your answer
+44. Find the value when x=...
+45. Find an equation of the straight line through
+46. Determine the equation of the line through
+47. Write down the equation of the line
+48. Find the equation of the line joining
+49. Find the equation of the line passing through
+50. Calculate the gradient of the line through
+51. Work out the gradient of the line through
+52. Determine the gradient of the line through
+53. Find the slope of the line through
+54. Calculate the slope of the line through
+55. State the gradient of
+56. State the y-intercept of
+57. Write down the gradient and y-intercept of
+58. Find the gradient and y-intercept of
+59. Rearrange the equation into the form y=mx+c
+60. Express the equation in the form y=mx+c
+61. Write the equation in the form ax+by=c
+62. Find the equation of the horizontal line through
+63. Find the equation of the vertical line through
+64. Find a line parallel to
+65. Find a line perpendicular to
+66. The line is parallel to
+67. The line is perpendicular to
+68. which passes through the point
+69. with gradient
+70. and passes through
+71. Determine whether the lines are parallel
+72. Show that the two lines are perpendicular
+73. Show that the points lie on a straight line
+74. Find the coordinates of the point of intersection
+75. Calculate the coordinates of the intersection
+76. Solve the simultaneous equations
+77. Find where the two lines meet
+78. Calculate the distance between
+79. Work out the distance between
+80. Find the length of
+81. Calculate the length of
+82. Find the coordinates of the midpoint of
+83. Calculate the midpoint of
+84. Determine the coordinates of the midpoint of
+85. M is the midpoint of
+86. Find the coordinates of the other endpoint
+87. Find the coordinates of B given midpoint M
+88. Find the x-intercept of
+89. Find the y-intercept of
+90. Find where the graph crosses the x-axis
+91. Find where the graph crosses the y-axis
+92. Evaluate f(...)
+93. Work out f(...)
+94. Find the value of f(...)
+95. Determine the value of f(...)
+96. If f(x)=
+97. The function f is defined by
+98. Find f(x+...)
+99. Find f(2x)
+100. Find f(x+h)
+101. Find x if f(x)=...
+102. Solve f(x)=...
+103. Calculate the input when f(x)=...
+104. Find the image of ... under f
+105. Evaluate g(...)
+106. Work out g(...)
+107. Find the value of g(...)
+108. Determine the value of g(...)
+109. If g(x)=
+110. The function g is defined by
+111. Find g(x+...)
+112. Find g(2x)
+113. Find g(x+h)
+114. Find x if g(x)=...
+115. Solve g(x)=...
+116. Calculate the input when g(x)=...
+117. Find the image of ... under g
+118. Find f(g(x))
+119. Find, in simplest form, f(g(x))
+120. Write an expression for f(g(x))
+121. Simplify f(g(x))
+122. Find the composite function fg(x)
+123. Find f(g(...))
+124. Find the domain of f(g(x))
+125. Solve f(g(x))=...
+126. Find g(f(x))
+127. Find, in simplest form, g(f(x))
+128. Write an expression for g(f(x))
+129. Simplify g(f(x))
+130. Find the composite function gf(x)
+131. Find g(f(...))
+132. Find the domain of g(f(x))
+133. Solve g(f(x))=...
+134. Find f(f(x))
+135. Find, in simplest form, f(f(x))
+136. Write an expression for f(f(x))
+137. Simplify f(f(x))
+138. Find the composite function ff(x)
+139. Find f(f(...))
+140. Find the domain of f(f(x))
+141. Solve f(f(x))=...
+142. Find g(g(x))
+143. Find, in simplest form, g(g(x))
+144. Write an expression for g(g(x))
+145. Simplify g(g(x))
+146. Find the composite function gg(x)
+147. Find g(g(...))
+148. Find the domain of g(g(x))
+149. Solve g(g(x))=...
+150. Write down an expression for f^-1(x)
+151. Find an expression for f^-1(x)
+152. Find f^-1(x)
+153. Determine the inverse of f
+154. Evaluate f^-1(...)
+155. Find the domain and range of f^-1(x)
+156. Show that f has an inverse
+157. Write down an expression for g^-1(x)
+158. Find an expression for g^-1(x)
+159. Find g^-1(x)
+160. Determine the inverse of g
+161. Evaluate g^-1(...)
+162. Find the domain and range of g^-1(x)
+163. Show that g has an inverse
+164. Find the domain and range of
+165. State the domain and range of
+166. Determine the domain and range of
+167. State the domain of
+168. Find the domain of
+169. State the range of
+170. Find the range of
+171. State the possible values of x
+172. State the possible values of y
+173. State the domain and range of these relations
+174. Which of the following are functions?
+175. Is this relation a function?
+176. Explain why this is not a function
+177. Use the vertical line test
+178. State whether the function is one-to-one
+179. Restrict the domain so the inverse exists
+180. State the largest possible domain of
+181. Find the minimum value of
+182. Find the maximum value of
+183. Factorise fully
+184. Factor completely
+185. Write as a product of two brackets
+186. Expand and simplify
+187. Multiply out and simplify
+188. Simplify fully
+189. Write in its simplest form
+190. Write as a single fraction
+191. Complete the square for
+192. Use completing the square to solve
+193. Solve by factorising
+194. Solve using the quadratic formula
+195. Find the discriminant of
+196. State the number of real roots of
+197. Find the real roots of
+198. Find the zeros of
+199. Find all possible values of x
+200. Find the coordinates of the turning point of
+201. Find the coordinates of the vertex of
+202. Write in the form a(x-h)^2+k
+203. Write in the form (x+a)^2+b
+204. Sketch the graph of
+205. Draw the graph of
+206. Use your calculator to draw
+207. Use your GDC to find
+208. Use a graphical method to solve
+209. Solve graphically
+210. Find the intersections of the graphs
+211. Find the coordinates where the graphs intersect
+212. Find the x-intercepts of the graph
+213. Find the y-intercept of the graph
+214. Find all the roots in the given interval
+215. Find the local maximum of
+216. Find the local minimum of
+217. Find the stationary points of
+218. Find the coordinates of the maximum point
+219. Find the coordinates of the minimum point
+220. State a suitable viewing window
+221. Use the graph to estimate
+222. Find the value of y when x=...
+223. Find the values of x when y=...
+224. State the asymptotes of
+225. Label the intercepts and turning points
+226. Give your answer to 2 decimal places
+227. Give your answer correct to 3 decimal places
+228. Give your answer correct to 3 significant figures
+229. Round your answer to 2 decimal places
+230. Round your answer to 3 significant figures
+231. Leave your answer in exact form
+232. Give your answer as a fraction
+233. Give your answer in surd form
+234. Give your answer in simplest surd form
+235. Show all your working
+236. Show that
+237. Prove that
+238. Verify that
+239. Hence find
+240. Hence solve
+241. Explain your reasoning
+242. Justify your answer
+243. Check your answer by substitution
+244. for x >= ...
+245. for x <= ...
+246. where x > ...
+247. where x < ...
+248. where x != ...
+249. for all real values of x
+250. in the interval [...]
+251. Given A(...) and B(...)
+252. the point A has coordinates
+253. the point B has coordinates
+254. the midpoint M has coordinates
+255. and g(x)=
+256. and f(x)=
+257. Find the value of the constant
+258. Find the value of k
+259. Do not use a calculator for this question.
+260. Do not use a calculator for this question. Show your working.
+261. Show clear algebraic working
+262. Show each stage of your working clearly
+263. Simplify sqrt(...)
+264. Show that sqrt(...) + sqrt(...) = ...
+265. Simplify sqrt(...) x sqrt(...)
+266. Expand and simplify (... + sqrt(...))(... - sqrt(...))
+267. Expand and simplify (... - ...sqrt(...))^2
+268. Simplify fully .../sqrt(...) + sqrt(...)
+269. Express ... in the form sqrt(a)+b, where a and b are integers
+270. in the form sqrt(a)+b, where a and b are integers
+271. in the form a+b*sqrt(c), where a, b and c are integers
+272. in the form a*sqrt(b), where a and b are integers
+273. in the form a+b*sqrt(...)
+274. in the form k*sqrt(...)
+275. where a and b are integers
+276. Rationalise the denominator of
+277. Rationalise the denominator and simplify
+278. Simplify the surd
+279. Write in simplest surd form
+280. Expand and simplify the brackets
+281. sqrt(...)  (square root)
+282. (...)^2  (squared brackets)
+283. Express ... as a single fraction in its simplest terms
+284. Express ... as a single fraction in its simplest form
+285. as a single fraction in its simplest terms
+286. as a single fraction in its simplest form
+287. Express
+288. Simplify fully the algebraic fraction
+289. Simplify the algebraic fraction
+290. Solve ... = ... (equation with fractions)
+291. Solve the equation with fractions
+292. (...)/(...)  (fraction)
+293. .../(...) + .../(...)  (two fractions added)
+294. .../(...) - .../(...)  (two fractions subtracted)
+295. .../(...) x .../(...)  (two fractions multiplied)
+296. .../(...) x .../(...) - .../(...)  (three fractions)
+297. Factorise the numerator and the denominator
+298. Show clear algebraic working.
+299. Complete the table of values for y=
+300. Complete the table of values for
+301. x values: 0.5, 1, 2, 3, 4, 6, 8
+302. x values:
+303. On the grid, draw the graph of y=
+304. On the grid, draw the graph of
+305. for ... <= x <= ...
+306. Draw the graph of y=
+307. Plot the graph of y=
+308. On the axes, sketch the graph of y=f(x)
+309. On the axes, sketch the graph of
+310. On the diagram, sketch the graph of y=
+311. for values of x between ... and ...
+312. Find the coordinates of the local minimum
+313. Find the coordinates of the local maximum
+314. Find the coordinates of the turning point
+315. Write down the equations of the asymptotes to the graph of y=f(x) that are parallel to the y-axis
+316. Write down the equations of the asymptotes that are parallel to the x-axis
+317. Write down the equations of the asymptotes
+318. Find the vertical asymptotes of
+319. Write down the x-coordinate of each point where the graph crosses the x-axis
+320. Find the coordinates of the point where the graph crosses the y-axis
+321. Find the coordinates of the points where the graph crosses the x-axis
+322. Use your graph to estimate the solutions of
+323. Use your graph to find
+324. f(x)=x^3/((x+1)(x-4))  (rational function)
+325. y=x+6/x  (x plus a fraction)
+326. y=(x-1)(7-x)  (two brackets)
+327. (a)
+328. (b)
+329. (c)
+330. (d)
