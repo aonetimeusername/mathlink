@@ -1,4 +1,4 @@
-# MathLink 2.5
+# MathLink 2.6
 
 MathLink turns a Casio fx-CG50 graphing calculator into a chat window for maths
 homework. You type a question on the calculator (or dictate it into the Mac
@@ -29,10 +29,10 @@ AI service under your own account and its terms.
 
 ## Install
 
-1. Unzip `mathlink-2.5.zip`. You get a folder `MathLink-2.5`.
+1. Unzip `mathlink-2.6.zip`. You get a folder `MathLink-2.6`.
 2. Open **Terminal** and go into that folder, for example:
    ```sh
-   cd ~/Downloads/MathLink-2.5
+   cd ~/Downloads/MathLink-2.6
    ```
 3. Check that everything is in place (this changes nothing):
    ```sh

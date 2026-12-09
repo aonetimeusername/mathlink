@@ -1,6 +1,6 @@
 {
   "name": "MathLink",
-  "version": "2.5",
+  "version": "2.6",
   "bundle": "Math Link.app",
   "executable": "MathLink",
   "bundle_id": "local.mathlink.app",

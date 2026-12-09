@@ -1,4 +1,4 @@
-MATHLINK 2.5 — темы и кнопки
+MATHLINK 2.6 — темы и кнопки
 
 Модель
 По умолчанию: Claude Sonnet 5.5, reasoning medium, через вход Claude Code на этом Маке.

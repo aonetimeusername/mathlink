@@ -671,7 +671,7 @@ int main(void)
         if(open&&!was_open){greeted=false;dirty=true;}
         if(!open&&was_open){connected=false;greeted=false;waiting=false;voice_active=false;voice_id++;if(screen!=TASK_FIELD)strcpy(status,"USB disconnected - chat saved on Mac");dirty=true;}
         was_open=open;
-        if(open){receive();if(!greeted&&loop%100==0)greeted=send_message("hello","MathLink fx-CG50 v2.5 school phrases");}
+        if(open){receive();if(connected&&!greeted)greeted=send_message("hello","MathLink fx-CG50 v2.6 school phrases"); /* write only after the Mac said ready */}
         if(dirty)draw();
         if(capture_pending&&open){capture_pending=false;usb_fxlink_screenshot(false);}
         key_event_t event=pollevent();

@@ -1,4 +1,4 @@
-MathLink 2.5 — 330 готовых формулировок
+MathLink 2.6 — 330 готовых формулировок
 
 1. Find the equation of the straight line through
 2. Find the gradient of the line through
